@@ -1,0 +1,12 @@
+[Appearance]
+AutoHideTabBar=true
+BackgroundBlur=true
+BackgroundOpacity=0.8
+ColorScheme=user:b8f5d208-111e-46c7-9cda-f388a9cdfe2b.colorscheme
+FontFamily=Monocraft
+FontPointSize=10
+UseSystemFont=false
+
+[Terminal]
+CursorBlinking=true
+CursorStyle=beam

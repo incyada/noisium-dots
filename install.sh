@@ -45,6 +45,8 @@ pkg_manager_check() {
     # basic if else chain that checks for the right package manager
     echo "2. Checking what distro this is through the package manager..."
     echo ""
+    # adding an artificial delay, so that you can read each of the major steps before it runs
+    sleep 2
     if command -v apt > /dev/null 2>&1; then
         echo "DISTRO BASE FOUND: DEBIAN"
         echo "Using apt as the package manager..."
@@ -86,6 +88,7 @@ repo_update_time() {
     echo "3. Updating repositories, but not updating packages"
     echo "[NOTE]: You will be asked to input your password here, as package list updates are usually like that."
     echo ""
+    sleep 2
     # checks if a variable is a certain string
     if [ "${pkg_manager}" = "rtfm" ]; then
         echo "command executed: sudo pacman -Sy"
@@ -104,6 +107,7 @@ repo_update_time() {
 packages_installation() {
     echo "4. Installing needed system packages"
     echo ""
+    sleep 2
     if [ "${pkg_manager}" = "redhatslop" ]; then
         # looks pretty unreadable, but i did my best to make it the opposite
         local copper="sudo dnf copr enable -y"
@@ -326,6 +330,7 @@ winget2 () {
 curvysphere() {
     echo "6. installing non-package files through curl and git"
     echo ""
+    sleep 2
     dependers
     winget2
 }
@@ -339,14 +344,16 @@ fold() {
 missinformation() {
     echo "5. creating missing needed folders (its just 2 lines)"
     echo ""
+    sleep 2
     fold icons/hicolor/512x512/apps
     fold aurorae/themes
 }
 
 # renaming all instances of my name (incyada), to the one of the user running the script
 yourname() {
-    echo "7. fixing filepaths to specify current user, instead of incyada"
+    echo "7. fixing filepaths to specify current user, instead of incyada (which is the dotfile's creator name)"
     echo ""
+    sleep 2
     # make a temporary backup for good measure
     # will be worked on
     cp -r ./kde ./kde-backup
@@ -362,6 +369,7 @@ yourname() {
 batterycheck() {
     echo "8. check if the device running the script isnt plugged 24/7"
     echo ""
+    sleep 2
     # null is nothing, who would have guessed
     # checks exit code of the command while running it
     if ls /sys/class/power_supply/BAT* >/dev/null 2>/dev/null; then
@@ -375,7 +383,6 @@ batterycheck() {
 
 # finally, with all of that being done, i can now manually, copy-paste everything
 # well not quite, i will add some complexity as to not make this code hideous
-# im tired and will explain this tomorrow
 imclose() {
     local backup="./kde-backup"
     local data="$HOME/.local/share"
@@ -393,6 +400,7 @@ imclose() {
         [color-schemes]="$data/color-schemes"
         [wallpapers]="$data/wallpapers"
         [konsole]="$data/konsole"
+        [kwi]="$data/kwi"
     )
 
     # run dry run if declared
@@ -492,9 +500,10 @@ imclose() {
 dotinstall() {
     echo "9. actually installing the dot files"
     echo ""
+    sleep 2
     # if you specify dry-run before everything else, it wont actually override your dotfiles before the script was ran
-    imclose plasma color-schemes wallpapers konsole kwin start-bloom configs aurorae
-    # if the theme doesnt get applied on the session, force it
+    imclose plasma color-schemes wallpapers konsole kwin start-bloom configs aurorae kwi
+    # if the theme doesnt get applied on the current session, force through this command
     plasma-apply-lookandfeel -a "Blackberry Noisium"
 }
 
@@ -508,7 +517,6 @@ newsoup() {
 }
 
 # now i can have an outro
-# been one of the longest couple of days
 script_outro() {
     # you are not needed anymore
     rm -rf kde-backup
