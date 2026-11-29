@@ -1,0 +1,8 @@
+{
+  "apps": [
+    "org.gnome.Nautilus",
+    "org.gnome.TextEditor",
+    "firefox",
+    "chromium"
+  ]
+}

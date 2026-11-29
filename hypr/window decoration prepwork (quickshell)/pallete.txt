@@ -1,0 +1,7 @@
+{
+  "headerBg": "#31363b",
+  "border": "#4d5257",
+  "text": "#fcfcfc",
+  "buttonHover": "#474c52",
+  "closeHover": "#da4453"
+}
