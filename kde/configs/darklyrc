@@ -4,9 +4,9 @@ FancyMargins=false
 MenuItemHeight=0
 ScrollBarTransient=true
 ScrollBarTransientAlwaysShowSlim=true
-ShadowIntensity=Low
-ShadowSize=ShadowSmall
-ShadowStrength=179
+ShadowIntensity=Maximum
+ShadowSize=ShadowVeryLarge
+ShadowStrength=128
 
 [Style]
 DisableDolphinUrlNavigatorBackground=false
@@ -18,8 +18,7 @@ TabBarDrawCenteredTabs=true
 TabUseBrighterCloseIcon=true
 TabsHeight=-5
 ToolBarDrawItemSeparator=true
-WidgetDrawShadow=false
-renderThinSeperatorBetweenTheScrollBar=true
+WidgetToolBarShadow=true
 
 [Windeco]
 ButtonSize=ButtonLarge

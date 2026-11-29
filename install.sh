@@ -401,6 +401,7 @@ imclose() {
         [wallpapers]="$data/wallpapers"
         [konsole]="$data/konsole"
         [kwi]="$data/kwi"
+        [darkly-gtk]="$data/themes"
     )
 
     # run dry run if declared
@@ -473,8 +474,7 @@ imclose() {
     }
 
     # copies any entry that have more unique filepaths
-    # basically boils down to "if its this, run this-and honestly? thats extravagant."
-    # how did i do my ai comment
+    # basically boils down to "if any of the following are here, just do this instead
     for item in "$@"; do
         if [[ -n "${simple[$item]}" ]]; then
             _do mkdir -p "${simple[$item]}"
