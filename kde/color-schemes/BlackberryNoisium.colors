@@ -82,11 +82,11 @@ DecorationHover=255,195,244
 ForegroundActive=255,255,255
 ForegroundInactive=165,107,157
 ForegroundLink=37,143,167
-ForegroundNegative=182,34,113
-ForegroundNeutral=168,145,13
+ForegroundNegative=182,14,107
+ForegroundNeutral=172,143,0
 ForegroundNormal=255,255,255
-ForegroundPositive=0,154,82
-ForegroundVisited=255,184,247
+ForegroundPositive=0,165,85
+ForegroundVisited=255,210,253
 
 [Colors:Tooltip]
 BackgroundAlternate=20,14,19

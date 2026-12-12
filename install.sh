@@ -502,7 +502,7 @@ dotinstall() {
     echo ""
     sleep 2
     # if you specify dry-run before everything else, it wont actually override your dotfiles before the script was ran
-    imclose plasma color-schemes wallpapers konsole kwin start-bloom configs aurorae kwi
+    imclose plasma color-schemes wallpapers konsole kwin start-bloom configs aurorae kwi darkly-gtk
     # if the theme doesnt get applied on the current session, force through this command
     plasma-apply-lookandfeel -a "Blackberry Noisium"
 }
